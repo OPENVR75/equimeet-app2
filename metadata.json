@@ -1,0 +1,7 @@
+{
+  "name": "EquiMeet - Find Your Midway Point",
+  "description": "An application to find a meeting spot like a restaurant or bar that is equidistant from all participants. The creator sets up a meeting, shares a link, and once everyone joins, the app suggests nearby places at the calculated midpoint. Participants can then vote for their favorite spot.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
